@@ -1,16 +1,62 @@
-# React + Vite
+# Portofolio Sekar Nova Odelia
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website portofolio pribadi untuk menampilkan profil, skill, dan proyek yang pernah saya kerjakan. Mendukung dark mode dan dua bahasa (Indonesia & English).
 
-Currently, two official plugins are available:
+**Live:** https://sekar-portofolio.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Preview](./public/preview.png)
 
-## React Compiler
+## Fitur
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Tampilan responsif untuk desktop, tablet, dan HP
+- Dark mode dan light mode
+- Pilihan bahasa Indonesia / English
+- Filter proyek berdasarkan kategori (Web App, Desktop App)
+- Galeri screenshot dengan lightbox untuk setiap proyek
+- Halaman detail proyek (Tani Sugih) berisi penjelasan, fitur, dan tech stack
+- Animasi scroll dan transisi dengan Framer Motion
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Bagian | Teknologi |
+| --- | --- |
+| Framework | React |
+| Build tool | Vite |
+| Styling | Tailwind CSS |
+| Animasi | Framer Motion |
+| Routing | React Router |
+| Icon | Material Symbols |
+
+## Proyek yang Ditampilkan
+
+| Proyek | Kategori | Teknologi |
+| --- | --- | --- |
+| [Tani Sugih](https://tanisugih.com/index.php) | Web App | PHP, JavaScript, MySQL |
+| Stok Manajemen Sistem | Web App | PHP, MySQL |
+| [Resep Nusantara](https://resep-nusantara-rose.vercel.app/) | Web App | React Native, Supabase |
+| Sistem Apotek | Desktop App | Java, MySQL, NetBeans |
+
+## Struktur Folder
+
+```
+src/
+├── components/
+│   ├── layout/        # Navbar, Footer
+│   └── sections/      # Hero, About, Skills, Portfolio, Contact, TaniSugihDetail
+├── context/           # ThemeContext, LanguageContext
+├── ui/                # Komponen kecil (ScrollReveal)
+├── App.jsx            # Routing
+└── main.jsx
+public/
+├── stok/              # Screenshot proyek
+└── tanisugih/         # Screenshot Tani Sugih
+```
+
+## Kontak
+
+- GitHub: [@sekarnovaodelia](https://github.com/sekarnovaodelia)
+- Email: sekarnovaodelia@gmail.com
+
+---
+
+Dibuat oleh Sekar Nova Odelia.
